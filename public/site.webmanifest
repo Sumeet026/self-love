@@ -1,0 +1,17 @@
+{
+  "name": "SpeakUp Anonymous Stories & Chat",
+  "short_name": "SpeakUp",
+  "description": "Speak your heart freely. 100% anonymous stories, confessions, and real-time stranger chat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#764ba2",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="50%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="url(#grad)"/>
+  <!-- Speech bubble -->
+  <path d="M26 30 C 26 23.37, 31.37 18, 38 18 L 62 18 C 68.63 18, 74 23.37, 74 30 L 74 54 C 74 60.63, 68.63 66, 62 66 L 42 66 L 30 78 L 30 66 C 27.5 66, 26 63.5, 26 60 Z" fill="#ffffff" filter="url(#shadow)"/>
+  <!-- Heart icon inside -->
+  <path d="M50 48.5 C 50 48.5, 38 41, 38 33.5 C 38 29.5, 41 27, 44.5 27 C 47 27, 49 28.5, 50 30 C 51 28.5, 53 27, 55.5 27 C 59 27, 62 29.5, 62 33.5 C 62 41, 50 48.5, 50 48.5 Z" fill="#ec4899"/>
+</svg>
